@@ -2,7 +2,7 @@
 
 ## 💡 MVP Features
 
-### 1. Feature List
+### 📋 1. Feature List
 
 Các tính năng cốt lõi trong phiên bản **MVP (Minimum Viable Product)**:
 
@@ -70,7 +70,7 @@ Các tính năng khác sẽ được phát triển ở phiên bản mở rộng 
 
 **Mục tiêu:** Ghi lại các khoản chi tiêu trong ngày.
 
-### Các bước thao tác:
+#### Các bước thao tác:
 1. Chọn tab “Ghi Chi Tiêu”.
 2. Nhập thông tin: tên khoản chi, số tiền, danh mục (ăn uống, đi lại...).
 3. Nhấn “Lưu”.
@@ -88,7 +88,7 @@ Các tính năng khác sẽ được phát triển ở phiên bản mở rộng 
 
 **Mục tiêu:** Đặt giới hạn chi tiêu và nhận cảnh báo khi vượt.
 
-### Các bước thao tác:
+#### Các bước thao tác:
 1. Mở tab “Ngân sách”.
 2. Nhập số tiền giới hạn.
 3. Khi tổng chi vượt ngưỡng → app hiển thị cảnh báo (popup hoặc notification).
@@ -104,7 +104,7 @@ Các tính năng khác sẽ được phát triển ở phiên bản mở rộng 
 **Người dùng:** Sinh viên muốn xem tổng chi theo thời gian.
 **Mục tiêu:** Nắm được thói quen chi tiêu qua biểu đồ trực quan.
 
-### Các bước thao tác:
+#### Các bước thao tác:
 1. Mở tab “Thống kê”.
 2. Chọn chế độ xem (ngày / tuần / tháng).
 3. Ứng dụng hiển thị biểu đồ tròn hoặc cột.
