@@ -109,6 +109,92 @@ Các tính năng khác sẽ được phát triển ở phiên bản mở rộng 
 2. Chọn chế độ xem (ngày / tuần / tháng).
 3. Ứng dụng hiển thị biểu đồ tròn hoặc cột.
 
+
+
+<!-- notionvc: 3319779c-ff9f-4fe3-ba21-1a384424c6e2 -->
+
 <p align = "center">
 <img width="960" height="480" alt="Statistics UserFlow" src="https://github.com/user-attachments/assets/435daca1-66a6-4564-b5ed-67e06c197b95" />
 </p>
+
+---
+
+## Market Research
+### Market Overview
+<ul>
+<li><strong>Trend:</strong> Personal finance management apps are gaining popularity due to rising financial literacy awareness and the need for budgeting among young people.</li>
+<li><strong>Target Audience:</strong> University and college students aged <em><strong>18–25</strong></em>, managing limited monthly budgets, allowances, or part-time incomes.</li>
+<li><strong>Pain Points:</strong>
+<ul>
+<li>Hard to track daily small expenses (food, transport, etc.)</li>
+<li>Lack of habit in budgeting or saving</li>
+<li>Confusion about where money goes monthly</li>
+<li>Inconsistent tools (spreadsheets, notes, etc.)</li>
+</ul>
+</li>
+</ul>
+
+---
+
+### Existing Competitors
+
+App Name | Key Features | Pros | Cons | Target Audience
+-- | -- | -- | -- | --
+Money Lover (Vietnam) | Expense tracking, budget, report, cloud sync | Localized, easy UI, VN currency | Many ads in free version, too many advanced options | Students & working adults
+Spendee | Shared wallets, expense categorization, colorful charts | Good UX, visual | Requires subscription for full features | General users
+Mint | Bank sync, bills, credit monitoring | Very detailed insights | U.S.-focused, not localized for VN | Working professionals
+Wallet by BudgetBakers | Multi-device sync, budgets, goal tracking | Cross-platform | Too complex for casual users | Adults
+SinhVienMoney (local startup) | Simple daily expense log | Tailored for students | Limited analytics | Students
+
+
+<p><strong>Gap:</strong></p>
+<p>Most existing apps are <em><strong>too complex</strong></em> or <em><strong>not student-centric</strong></em>. There’s room for a lightweight, localized, simple app focused on <strong>daily spending and alerts</strong>.</p>
+
+---
+
+### 3. Unique Value Proposition (UVP)
+<blockquote>
+<p>“A simple, offline-first money tracker that helps students control their spending habits through smart alerts and visual summaries.”</p>
+</blockquote>
+<ul>
+<li><strong>Offline-first:</strong> Works without internet (using AsyncStorage).</li>
+<li><strong>Smart budget alerts:</strong> Warns before overspending weekly/monthly.</li>
+<li><strong>Visual summaries:</strong> Quick daily/weekly charts (not overcomplicated).</li>
+<li><strong>Localized:</strong> Vietnamese language, VND currency, familiar UX.</li>
+</ul>
+
+---
+
+### 4. Market Size (Vietnam Context)
+<ul>
+<li><strong>~1.7</strong> million university students (source: Vietnam MoET, 2023)</li>
+<li><strong>90%</strong> use smartphones daily; <strong>~70%</strong> use finance-related apps (banking, payments)</li>
+<li>Potential TAM (Total Addressable Market): ~1.2 million students</li>
+<li>Primary channels: university communities, Zalo/Facebook groups, campus marketing</li>
+</ul>
+
+---
+
+### 5. User Persona Example
+<p><strong>Name:</strong> Linh, 20, 2nd-year student at HCMUT</p>
+<p><strong>Behavior:</strong> Spends mostly on food, coffee, and transport. Uses Excel occasionally but forgets to update.</p>
+<p><strong>Needs:</strong> Easy way to track daily expenses, get alerts when overspending, see quick summaries.</p>
+<p><strong>Pain:</strong> “I don’t know where my money goes each month.”</p>
+
+---
+
+### 6. Market Opportunities
+<ul>
+<li>Lack of <strong>Vietnamese student-focused</strong> financial apps.</li>
+<li>Integration potential with <strong>e-wallets (Momo, ZaloPay)</strong> in later phases.</li>
+<li>Awareness campaigns around “Smart Spending Student” challenges.</li>
+</ul>
+
+---
+
+### 7. Future Expansion
+<ul>
+<li>Cloud sync for multi-device access</li>
+<li>AI spending advice (using historical data)</li>
+<li>Gamified saving goals (streaks, rewards)</li>
+</ul>
