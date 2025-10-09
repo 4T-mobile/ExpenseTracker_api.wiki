@@ -1,6 +1,4 @@
 # 📱 Student Expense Tracker
-
-## 💬 Slogan
 > *"Track Smart, Spend Wise."* 💸
 
 ## 📝 Description
