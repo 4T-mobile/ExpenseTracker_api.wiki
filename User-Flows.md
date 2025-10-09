@@ -1,4 +1,4 @@
-### 🔹 User Flow 1 – Sign Up / Login
+### 1. User Flow 1 – Sign Up / Login
 
 **User:** First-time student using the app.
 **Goal:** Create an account or log in to start tracking expenses.
@@ -15,7 +15,7 @@
 
 ---
 
-### 🔹 User Flow 2 – Record Expense (Expense Tracker)
+### 2. User Flow 2 – Record Expense (Expense Tracker)
 
 **User:** Logged-in student.
 **Goal:** Log daily expenses.
@@ -32,7 +32,7 @@
 
 ---
 
-### 🔹 User Flow 3 – Set Budget & Alerts
+### 3. User Flow 3 – Set Budget & Alerts
 
 **User:** Student aiming to manage monthly spending.
 **Goal:** Set a spending limit and get alerts when exceeding it.
@@ -48,7 +48,7 @@
 
 ---
 
-### 🔹 User Flow 4 – View Expense Statistics
+### 4. User Flow 4 – View Expense Statistics
 
 **User:** Student reviewing spending history.
 **Goal:** Understand spending habits through visual charts.
