@@ -50,8 +50,7 @@ Other features will be expanded in later versions based on user feedback.
 **User:** First-time student using the app.
 **Goal:** Create an account or log in to start tracking expenses.
 
-#### Steps:
-
+**Steps:**
 1. Open the app.
 2. Select "Sign Up" (if no account yet).
 3. Enter email and password → confirm.
@@ -68,8 +67,7 @@ Other features will be expanded in later versions based on user feedback.
 **User:** Logged-in student.
 **Goal:** Log daily expenses.
 
-#### Steps:
-
+**Steps:**
 1. Open the "Record Expense" tab.
 2. Enter details: expense name, amount, and category (food, transport, etc.).
 3. Press "Save."
@@ -86,8 +84,7 @@ Other features will be expanded in later versions based on user feedback.
 **User:** Student aiming to manage monthly spending.
 **Goal:** Set a spending limit and get alerts when exceeding it.
 
-#### Steps:
-
+**Steps:**
 1. Open the "Budget" tab.
 2. Enter the spending limit.
 3. When total expenses exceed the threshold → app displays a warning (popup or notification).
@@ -103,8 +100,7 @@ Other features will be expanded in later versions based on user feedback.
 **User:** Student reviewing spending history.
 **Goal:** Understand spending habits through visual charts.
 
-#### Steps:
-
+**Steps:**
 1. Open the "Statistics" tab.
 2. Select view mode (day / week / month).
 3. App displays pie or bar charts.
