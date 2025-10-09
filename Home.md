@@ -118,6 +118,40 @@ Các tính năng khác sẽ được phát triển ở phiên bản mở rộng 
 </p>
 
 ---
+# II. MÔ HÌNH KINH DOANH
+
+## 1. Thông tin hệ thống
+
+| Tên hệ thống | Ứng dụng Quản lý Chi tiêu Sinh viên |
+|--------------|-------------------------------------|
+| Địa điểm | Các trường đại học tại Việt Nam |
+| Thông tin liên hệ | - SĐT: 0123456789<br>- Email: toan.le3008biot@hcmut.edu.vn<br>- Website: spendwise.com.vn<br>- Mạng xã hội: SpendWise SV |
+| Lĩnh vực kinh doanh | Ứng dụng quản lý tài chính |
+
+## 2. Khung tuyển bổ giá trị
+
+| Thành phần | Mô tả |
+|------------|-------|
+| Lợi ích | - Quản lý chi tiêu hiệu quả<br>- Tiết kiệm thời gian<br>- Kiểm soát tài chính<br>- Hình thành thói quen tốt |
+| Khó khăn | - Thiếu ý thức quản lý tài chính<br>- Khó kiểm soát chi tiêu<br>- Thường xuyên vượt ngân sách<br>- Không có công cụ phù hợp |
+| Việc làm của khách hàng | - Ghi chép chi tiêu<br>- Lập kế hoạch tài chính<br>- Theo dõi ngân sách<br>- Phân tích thói quen<br>- Tiết kiệm |
+| Giải pháp tạo lợi ích | - Giao diện đơn giản<br>- Nhập liệu nhanh<br>- Cảnh báo tự động<br>- Thống kê trực quan |
+| Giải pháp giảm khó khăn | - Miễn phí<br>- Đăng ký đơn giản<br>- Hoạt động offline<br>- Giao diện thân thiện |
+| Sản phẩm | - Ứng dụng mobile<br>- Ghi chép chi tiêu<br>- Đặt ngân sách<br>- Thống kê<br>- Cảnh báo |
+
+## 3. Khung mô hình kinh doanh
+
+### BUSINESS MODEL CANVAS
+
+| Đối tác chính | Hoạt động chính | Tuyển bổ giá trị | Mối quan hệ khách hàng | Phân khúc khách hàng |
+|---------------|-----------------|------------------|------------------------|----------------------|
+| -Trường đại học, cao đẳng<br>-Hội sinh viên<br>-Ngân hàng, ví điện tử<br>-Dịch vụ sinh viên (nhà trọ, quán ăn) | -Phát triển và bảo trì ứng dụng<br>-Nghiên cứu hành vi chi tiêu<br>-Marketing<br>-Hỗ trợ người dùng<br>-Thu thập phản hồi | -Miễn phí, dễ dùng<br>-Kiểm soát chi tiêu<br>-Cảnh báo thông minh<br>-Thống kê trực quan<br>-Hoạt động offline<br>-Bảo mật | -Hỗ trợ qua email, chatbot, mạng xã hội<br>-Cộng đồng người dùng<br>-Hướng dẫn chi tiết<br>-Cập nhật dựa trên phản hồi | Sinh viên đại học và cao đẳng:<br>-Độ tuổi 18-25<br>-Thu nhập hạn chế<br>-Cần quản lý tài chính |
+| | **Nguồn lực chính**<br>-Đội ngũ phát triển<br>-Dữ liệu người dùng<br>-Công nghệ: React Native, AsyncStorage<br>-Marketing online | | **Kênh**<br>-App Store, Google Play<br>-Website<br>-Mạng xã hội<br>-Quảng cáo tại trường<br>-Hợp tác Hội SV | |
+
+| Cơ cấu chi phí | Dòng doanh thu |
+|----------------|----------------|
+| -Phát triển ứng dụng<br>-Bảo trì server<br>-Marketing và quảng cáo<br>-Vận hành và hỗ trợ<br>-Chi phí đối tác | -Phiên bản Premium (tính năng nâng cao)<br>-Quảng cáo trong ứng dụng<br>-Hoa hồng từ đối tác (ngân hàng, ví điện tử)<br>-Dịch vụ phân tích cho doanh nghiệp |
+---
 
 ## Market Research
 ### Market Overview
