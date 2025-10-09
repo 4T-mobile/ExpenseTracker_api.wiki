@@ -1,4 +1,4 @@
-### 📋 1. Feature List
+### 1. Feature List
 
 Core features included in the **MVP (Minimum Viable Product)** version:
 
@@ -11,7 +11,7 @@ Core features included in the **MVP (Minimum Viable Product)** version:
 
 ---
 
-### 📈 2. Impact–Effort Matrix
+### 2. Impact–Effort Matrix
 
 | Feature                      | Impact (1–5) | Effort (1–5) | Priority | Notes                                              |
 | ---------------------------- | ------------ | ------------ | -------- | -------------------------------------------------- |
@@ -28,7 +28,7 @@ Other features will be expanded in later versions based on user feedback.
 
 ---
 
-### 💬 3. MVP Justification
+### 3. MVP Justification
 
 | Reason                          | Description                                                                                              |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------- |
