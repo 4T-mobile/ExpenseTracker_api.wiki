@@ -4,8 +4,6 @@ This wiki serves as the central hub for all project information — from plannin
 
 ---
 
-## 📘 **Table of Contents**
-
 ### 1. [Project Overview](https://github.com/4T-mobile/ExpenseTracker_api/wiki/Project-Overview)
 Includes:  
 - **Project Name**  
