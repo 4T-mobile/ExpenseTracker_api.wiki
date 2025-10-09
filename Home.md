@@ -4,29 +4,29 @@ This wiki serves as the central hub for all project information — from plannin
 
 ---
 
-### ** 1. [Project Overview](https://github.com/4T-mobile/ExpenseTracker_api/wiki/Project-Overview) **
+### 1. [**Project Overview**](https://github.com/4T-mobile/ExpenseTracker_api/wiki/Project-Overview)
 Includes:  
 - **Project Name**  
 - **Slogan**  
 - A short statement describing the **purpose** and **goals** of the mobile app.
 
 
-### ** 2. [Market Research](https://github.com/4T-mobile/ExpenseTracker_api/wiki/Market-Research) **
+### 2. [Market Research](https://github.com/4T-mobile/ExpenseTracker_api/wiki/Market-Research)
 Research at least **5 similar products** currently available in the market.  
 Summarize insights and highlight **gaps or opportunities** your app addresses.
 
 
-### ** 3. [Business Canvas](https://github.com/4T-mobile/ExpenseTracker_api/wiki/Business-Canvas) **
+### 3. [Business Canvas](https://github.com/4T-mobile/ExpenseTracker_api/wiki/Business-Canvas)
 Present your **Business Model Canvas** using a diagram or table.  
 Emphasize your **unique value proposition** compared to existing products.
 
 
-### ** 4. [MVP Features](https://github.com/4T-mobile/ExpenseTracker_api/wiki/MVP-Features) **
+###  4. [MVP Features](https://github.com/4T-mobile/ExpenseTracker_api/wiki/MVP-Features)
 Identify and justify your **Minimum Viable Product (MVP)** features.  
 Use an **Impact–Effort Matrix** to prioritize and explain your choices.
 
 
-### ** 5. [User Flows](https://github.com/4T-mobile/ExpenseTracker_api/wiki/User-Flows) **
+### 5. [User Flows](https://github.com/4T-mobile/ExpenseTracker_api/wiki/User-Flows)
 Include **user flow diagrams** for at least two crucial MVP features.  
 Show how typical users will interact with these features step-by-step.
 
