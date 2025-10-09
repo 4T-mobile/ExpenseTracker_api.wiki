@@ -118,7 +118,7 @@ Các tính năng khác sẽ được phát triển ở phiên bản mở rộng 
 </p>
 
 ---
-# II. MÔ HÌNH KINH DOANH
+# MÔ HÌNH KINH DOANH
 
 ## 1. Thông tin hệ thống
 
