@@ -1,5 +1,4 @@
-## 📱 Project Name
-**Student Expense Tracker**
+# 📱 Student Expense Tracker
 
 ## 💬 Slogan
 > *"Track Smart, Spend Wise."* 💸
